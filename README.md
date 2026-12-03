@@ -1,4 +1,4 @@
-# Information Technology
+# Information Technology `zero-day x zero-knowledge`
 
 ### About me
 
@@ -30,7 +30,3 @@ The goal is to build systems that are easier to understand, maintain, troublesho
 I want to turn more of that work into small utilities, reproducible lab setups, and documentation worth returning to.
 
 Not just the final configuration, but the context behind it: what I was trying to achieve, what failed, what changed, and how I verified the result.
-
----
-
-# **The two zeroes are intentional:** `zero-day × zero-knowledge`.
