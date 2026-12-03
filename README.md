@@ -1,6 +1,4 @@
-# About Me
-
-**Systems. Networks. Security.**  
+# About Me - **Systems. Networks. Security.**  
 
 ## Working backward from “why?”
 
