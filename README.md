@@ -2,8 +2,6 @@
 
 **Systems. Networks. Security.**  
 
-[Website](https://gesc00.com) · [Repositories](https://github.com/gesc00?tab=repositories) · [Contact](https://gesc00.com/#contact)
-
 ---
 
 ## Working backward from “why?”
