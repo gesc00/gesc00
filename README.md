@@ -33,6 +33,4 @@ Not just the final configuration, but the context behind it: what I was trying t
 
 ---
 
-**The two zeroes are intentional:** `zero-day × zero-knowledge`.
-
-More context, projects, contact information, and the thinking behind the name live at **[gesc00.com](https://gesc00.com)**.
+# **The two zeroes are intentional:** `zero-day × zero-knowledge`.
