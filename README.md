@@ -1,6 +1,6 @@
 ## **About Me - Systems & Networks & Security**  
 
-## Working backward from “why?”
+# Working backward from “why?”
 
 I started with YouTube, found my way into the terminal, and kept learning by building.
 
@@ -8,7 +8,7 @@ My focus is hands-on work with operating systems, networks, virtualization, and 
 
 Getting something running is the starting point. Understanding why it works—and what happens when it doesn’t—is the interesting part.
 
-## How I approach a problem
+# How I approach a problem
 
 - **Establish a baseline.** Know what working looks like.
 - **Question the configuration.** Defaults are a starting point, not an explanation.
@@ -16,7 +16,7 @@ Getting something running is the starting point. Understanding why it works—an
 - **Check the result.** A plausible fix still needs testing.
 - **Document the reasoning.** Keep the explanation, not just the commands.
 
-## Building toward
+# Building toward
 
 My current certification track is **CCNA**, supported by practical networking work.
 
