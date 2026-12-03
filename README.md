@@ -1,5 +1,5 @@
-# **Information Technology.**  
-### Working backward from “why?”
+# **Information Technology**  
+### About me
 
 I started with YouTube, eventually found my way into the terminal, and kept learning by building.
 
@@ -7,13 +7,17 @@ My focus is hands-on work with operating systems, networks, virtualization, and 
 
 Getting something running is the starting point. Understanding why it works and what happens when it doesn’t is the interesting part.
 
-### How I approach a problem
+### Approaching a problem
 
-- **Understand the environment.** Establish expected behaviour, identify dependencies, and determine the scope of the issue.
-- **Gather evidence.** Use logs, system metrics, configuration checks, and network diagnostics to separate symptoms from causes.
-- **Test systematically.** Form a hypothesis, isolate variables, and make controlled changes with a clear rollback path.
-- **Validate beyond the fix.** Confirm normal operation, check for regressions, and consider performance, security, and reliability.
-- **Document for repeatability.** Record the reasoning, configuration changes, verification steps, and recovery procedures—not just the commands.
+**Understand the environment:** Establish expected behaviour, identify dependencies, and determine the scope of the issue.
+
+**Gather evidence:** Use logs, system metrics, configuration checks, and network diagnostics to separate symptoms from causes.
+
+**Test systematically.** Form a hypothesis, isolate variables, and make controlled changes with a clear rollback path.
+
+**Validate beyond the fix.** Confirm normal operation, check for regressions, and consider performance, security, and reliability.
+
+**Document for repeatability.** Record the reasoning, configuration changes, verification steps, and recovery procedures—not just the commands.
 
 ### Building towards
 
