@@ -1,19 +1,22 @@
-# IT & Developer
+# IT & Developer :trollface:
 
-### About me
+### <ins>About me</ins>
 
 My focus is hands-on work with operating systems, networks, virtualization, and security fundamentals. The lab gives me room to experiment, introduce faults deliberately, and troubleshoot back to a known-good state.
 
 Getting something running is the starting point. Understanding why it works, what it depends on, and what happens when it fails is the interesting part.
 
-### What keeps me curious
+### <ins>What keeps me curious</ins>
 
-- **Systems and infrastructure:** How hardware, operating systems, services, and virtual environments fit together—and where their dependencies become points of failure.
-- **Networking and identity:** How devices communicate, how services resolve and reach each other, and how authentication and access controls establish boundaries.
-- **Automation and tooling:** How scripts and small utilities can reduce repetitive work, make configurations reproducible, and make troubleshooting less dependent on guesswork.
-- **Security and resilience:** How to reduce exposure, contain failures, and recover reliably—not just keep something running under ideal conditions.
+**Systems and infrastructure:** How hardware, operating systems, services, and virtual environments fit together—and where their dependencies become points of failure.
 
-### Current focus
+**Networking and identity:** How devices communicate, how services resolve and reach each other, and how authentication and access controls establish boundaries.
+
+**Automation and tooling:** How scripts and small utilities can reduce repetitive work, make configurations reproducible, and make troubleshooting less dependent on guesswork.
+
+**Security and resilience:** How to reduce exposure, contain failures, and recover reliably—not just keep something running under ideal conditions.
+
+### <ins>Current focus</ins>
 
 Projects that connect systems administration, networking, automation, and security across the full lifecycle: deployment, configuration, monitoring, maintenance, and recovery.
 
@@ -29,7 +32,7 @@ Not just the final configuration, but the context behind it: what I was trying t
 
 ---
 
-### Support me 
+### <ins>Support me</ins> 
 `BTC: bc1qpmlj8zy9cw5lgmudzegdj854xeg8yu2r2z7zfq`
 
 `ETH: 0xA8D201Fc24ca36eC9515eEd8fa9B2AB8428c2EA2`
