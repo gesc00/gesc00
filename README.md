@@ -1,8 +1,6 @@
-# Information Technology
+# IT & Developer
 
 ### About me
-
-I started with YouTube, found my way into the terminal, and kept learning by building.
 
 My focus is hands-on work with operating systems, networks, virtualization, and security fundamentals. The lab gives me room to experiment, introduce faults deliberately, and troubleshoot back to a known-good state.
 
@@ -15,19 +13,17 @@ Getting something running is the starting point. Understanding why it works, wha
 - **Automation and tooling:** How scripts and small utilities can reduce repetitive work, make configurations reproducible, and make troubleshooting less dependent on guesswork.
 - **Security and resilience:** How to reduce exposure, contain failures, and recover reliably—not just keep something running under ideal conditions.
 
-### Building towards
+### Current focus
 
 Projects that connect systems administration, networking, automation, and security across the full lifecycle: deployment, configuration, monitoring, maintenance, and recovery.
+
+I want to turn more of that work into small utilities, reproducible lab setups, and documentation worth returning to.
 
 I’m continuing to develop my understanding of Windows and Linux, Active Directory and Group Policy, network services, virtualization, and identity and access management. I want to extend that foundation through scripting, configuration management, monitoring, and tested backup and recovery procedures.
 
 Alongside Python, I’m exploring Rust, JavaScript, and C, while becoming more familiar with macOS. These are areas of ongoing learning, with an emphasis on understanding how different languages and platforms approach real problems.
 
-The goal is to build systems that are easier to understand, maintain, troubleshoot, and secure—and tools that make working with them less repetitive.
-
-### Making the learning useful
-
-I want to turn more of that work into small utilities, reproducible lab setups, and documentation worth returning to.
+The goal is to build systems that are easier to understand, maintain, troubleshoot, and secure, as well as tools that make working with them less repetitive.
 
 Not just the final configuration, but the context behind it: what I was trying to achieve, what failed, what changed, and how I verified the result.
 
