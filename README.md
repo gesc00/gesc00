@@ -2,25 +2,27 @@
 
 ### <ins>About me</ins>
 
-My focus is hands-on work with operating systems, networks, virtualization, and security fundamentals. The lab gives me room to experiment, introduce faults deliberately, and troubleshoot back to a known-good state.
+I work across IT and software development, with a hands-on focus on Windows and Linux systems, networking, virtualization, and programming.
 
-Getting something running is the starting point. Understanding why it works, what it depends on, and what happens when it fails is the interesting part.
+My lab is where I connect those areas: deploying services, configuring access, writing tools, deliberately breaking things, and troubleshooting back to a known-good state. Getting something running is the starting point. Understanding its dependencies, tracing its behavior, and knowing how to recover when it fails are what make the work interesting.
 
-### <ins>What keeps me curious</ins>
+I approach development with the same mindset: understand the problem, build a workable solution, test its assumptions, and make failures easier to diagnose.
 
-**Systems and infrastructure:** How hardware, operating systems, services, and virtual environments fit together—and where their dependencies become points of failure.
+### <ins>What drives me</ins>
 
-**Networking and identity:** How devices communicate, how services resolve and reach each other, and how authentication and access controls establish boundaries.
+**Systems and infrastructure:** Understanding how troubleshooting, operating systems, services, storage, and virtual machines interact. 
 
-**Automation and tooling:** How scripts and small utilities can reduce repetitive work, make configurations reproducible, and make troubleshooting less dependent on guesswork.
+**Networking and identity:** Working through DNS resolution, IP addressing, routing, and service connectivity, alongside authentication and authorization. 
 
-**Security and resilience:** How to reduce exposure, contain failures, and recover reliably—not just keep something running under ideal conditions.
+**Software development:** Writing programs with clear responsibilities, validated inputs, and useful error handling. My interests include debugging, testing edge cases, and understanding how applications interact with files, processes, and network services.
 
-### <ins>Current focus</ins>
+**Automation and tooling:** Using scripts and small utilities to handle repeatable tasks, inspect system state, and validate configurations. The aim is automation that is readable, repeatable, and safe to rerun, not something that only works once.
 
-Projects that connect systems administration, networking, automation, and security across the full lifecycle: deployment, configuration, monitoring, maintenance, and recovery.
+**Security and recovery:** Applying least privilege, limiting unnecessary exposure, and testing recovery procedures. A backup matters when it can be restored; a configuration change matters when its effects can be verified and reversed.
 
-I want to turn more of that work into small utilities, reproducible lab setups, and documentation worth returning to.
+### <ins>Technical roadmap</ins>
+
+Create projects that connect systems administration, networking, automation, and security across the full lifecycle: deployment, configuration, monitoring, maintenance, and recovery.
 
 I’m continuing to develop my understanding of Windows and Linux, Active Directory and Group Policy, network services, virtualization, and identity and access management. I want to extend that foundation through scripting, configuration management, monitoring, and tested backup and recovery procedures.
 
@@ -28,11 +30,9 @@ Alongside Python, I’m exploring Rust, JavaScript, and C, while becoming more f
 
 The goal is to build systems that are easier to understand, maintain, troubleshoot, and secure, as well as tools that make working with them less repetitive.
 
-Not just the final configuration, but the context behind it: what I was trying to achieve, what failed, what changed, and how I verified the result.
-
 ---
 
-### <ins>Support me</ins> 
+### <ins>Support my work</ins> 
 `BTC: bc1qpmlj8zy9cw5lgmudzegdj854xeg8yu2r2z7zfq`
 
 `ETH: 0xA8D201Fc24ca36eC9515eEd8fa9B2AB8428c2EA2`
