@@ -33,8 +33,4 @@ The goal is to build systems that are easier to understand, maintain, troublesho
 ---
 
 ### <ins>Support my work</ins> 
-`BTC: bc1qpmlj8zy9cw5lgmudzegdj854xeg8yu2r2z7zfq`
-
-`ETH: 0xA8D201Fc24ca36eC9515eEd8fa9B2AB8428c2EA2`
-
-`XMR: 86Z25oVdnuEXYrmpGpoV3q8FfZBiPD8kAXcQJXxGQEamDsYP4GiR1ztaTjwYm7okC4Cp165XKEohWSJNt5w6wXGCJeHyWtq`
+`https://buymeacoffee.com/gesc00`
