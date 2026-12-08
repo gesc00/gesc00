@@ -1,4 +1,4 @@
-# IT & Developer :trollface:
+# IT Researcher & Developer :trollface:
 
 ### <ins>About me</ins>
 
