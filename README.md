@@ -1,12 +1,10 @@
-# IT Researcher & Developer :trollface:
+# IT & Developer :trollface:
 
 ### <ins>About me</ins>
 
-I work across IT and software development, with a hands-on focus on Windows and Linux systems, networking, virtualization, and programming.
+Here you'll find a short description regarding my expertise in IT and source codes for applications I've made open-source as a developer. 
 
-My lab is where I connect those areas: deploying services, configuring access, writing tools, deliberately breaking things, and troubleshooting back to a known-good state. Getting something running is the starting point. Understanding its dependencies, tracing its behavior, and knowing how to recover when it fails are what make the work interesting.
-
-I approach development with the same mindset: understand the problem, build a workable solution, test its assumptions, and make failures easier to diagnose.
+In IT, my main focuses are configuring access, writing tools, deliberately breaking things, and troubleshooting back to a known-good state. Getting something running is the starting point. Understanding its dependencies, tracing its behavior, and knowing how to recover when it fails are what make the work interesting.
 
 ### <ins>What drives me</ins>
 
@@ -26,7 +24,7 @@ Create projects that connect systems administration, networking, automation, and
 
 I’m continuing to develop my understanding of Windows and Linux, Active Directory and Group Policy, network services, virtualization, and identity and access management. I want to extend that foundation through scripting, configuration management, monitoring, and tested backup and recovery procedures.
 
-Alongside Python, I’m exploring Rust, JavaScript, and C, while becoming more familiar with macOS. These are areas of ongoing learning, with an emphasis on understanding how different languages and platforms approach real problems.
+Alongside Python, I’m exploring Rust, Java, JS, C, and Swift, while becoming more familiar with macOS. These are areas of ongoing learning, with an emphasis on understanding how different languages and platforms approach real problems.
 
 The goal is to build systems that are easier to understand, maintain, troubleshoot, and secure, as well as tools that make working with them less repetitive.
 
